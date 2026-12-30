@@ -1,0 +1,98 @@
+/* pages converted from Homestead: light page, same banner and footer */
+.page main{background:#fff;color:#333;overflow-x:clip}
+.page section{position:relative;background-size:cover;background-position:center}
+.page section .in{display:flex;flex-direction:column;align-items:center;gap:22px;max-width:1140px;padding:40px 24px}
+:where(.page .in>*,.cl>*,.card>*,.grp>*){max-width:100%}
+.page img{max-width:100%;height:auto}
+.t{width:100%;max-width:860px;font-size:17px;line-height:1.55;overflow-wrap:break-word;color:#333}
+.t.hd{color:#0b2d4e;font-weight:600;font-size:clamp(23px,5vw,30px);line-height:1.25}
+.t a{color:#0b5394;text-decoration:underline;overflow-wrap:anywhere}
+.t ul,.t ol{padding-left:1.5em}
+.t p{margin:0}
+.t table{border-collapse:collapse;max-width:100%}
+a.blk{display:block;width:100%;max-width:860px}
+.page hr{width:100%;border:0;border-top:1px solid #b9c4cf}
+.rw{display:flex;flex-wrap:wrap;gap:24px 28px;justify-content:center;width:100%;align-items:flex-start}
+.cl{flex:0 1 var(--w);min-width:min(100%,var(--w),230px);display:flex;flex-direction:column;align-items:center;gap:14px}
+a.pic{display:block;max-width:100%}
+a.pic img,.cl img,.in>img{display:block}
+.btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:9px 22px;border-radius:22px;background:#0b2d4e;color:#fff;font-weight:600;font-size:16px;line-height:1.3;text-decoration:none}
+a.btn:hover{background:#17507f}
+.hxs{gap:8px;max-width:1000px}
+.hx{display:flex;align-items:center;justify-content:center;width:142px;height:142px;background:url(img/hexagon.png) center/contain no-repeat;color:#0b5394;text-decoration:none;font-weight:600;font-size:14px;line-height:1.2;text-align:center}
+.hx span{max-width:112px}
+a.hx:hover{text-decoration:underline}
+.card{display:flex;flex-direction:column;align-items:center;gap:14px;width:100%;padding:18px;border:1px solid #d5dde5;border-radius:12px;background:#fff;text-decoration:none;box-shadow:0 2px 8px rgba(11,45,78,.08)}
+a.card:hover{border-color:#0b5394}
+.grp{display:flex;flex-direction:column;align-items:center;gap:20px;width:100%}
+.v{width:100%}
+.yt{position:relative;display:block;aspect-ratio:16/9;background:#000;overflow:hidden}
+.page .yt img{width:100%;height:100%;object-fit:cover;display:block}
+.yt::after{content:"";position:absolute;left:50%;top:50%;width:62px;height:44px;margin:-22px 0 0 -31px;border-radius:12px;background:rgba(190,0,0,.92) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M8 5v14l11-7z'/%3E%3C/svg%3E") center/28px no-repeat}
+.yt:hover::after{background-color:#e00000}
+iframe{border:0;display:block;max-width:100%}
+.vf{width:100%;aspect-ratio:16/9;height:auto}
+.fx,.jot{width:100%}
+.jot{max-width:760px}
+.gal{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;width:100%}
+.gal figure{flex:0 1 var(--w);min-width:min(100%,150px);background:#f2f5f8;border-radius:8px;overflow:hidden}
+.gal figure>a:not(.yt){display:block;text-decoration:none;color:#0b2d4e}
+.gal figure>a:not(.yt) img,.gal figure>img{display:block;width:100%;height:auto}
+.gal figcaption,.cap{display:block;padding:10px 12px;text-align:center;font-size:15px;line-height:1.35;color:#0b2d4e;font-weight:600}
+.ct,.cd{display:block}.ct+.cd{font-weight:400;margin-top:4px}
+.people{display:flex;flex-wrap:wrap;gap:36px;justify-content:center}
+.person{flex:0 1 280px;text-align:center}
+.page .person img{width:150px;height:150px;object-fit:cover;object-position:top;border-radius:50%;display:block;margin:0 auto 12px}
+.emb{width:100%}
+.emb audio{max-width:100%}
+.page .emb.full{width:100vw!important;max-width:none!important;margin:0 calc(50% - 50vw)!important}
+.page section .in:has(.full){padding-top:0;padding-bottom:0}
+.fm{width:100%;max-width:648px;display:grid;gap:8px}
+.fm label{font-weight:600;margin-top:12px}
+.fm input,.fm textarea{width:100%;font:inherit;padding:11px;border:1px solid #8b98a5;border-radius:4px}
+.fm button{justify-self:center;margin-top:16px;min-height:46px;padding:0 28px;font:inherit;font-weight:600;border:0;border-radius:22px;background:#8b98a5;color:#fff}
+.emb:not(.full) h2{text-shadow:none}
+.cl:has(>.btn:only-child){flex-basis:auto;min-width:0}
+.t.mid-t{text-align:center}
+.gal figure>a:not(.yt) img,.gal figure>img{aspect-ratio:var(--ar);object-fit:cover}
+.happy{width:100%;max-width:340px;height:232px;overflow:hidden;border-radius:14px;background:#d1d1d1}
+.happy iframe{width:100%;height:539px}
+.li{display:flex;align-items:center;gap:10px;padding:3px 0}
+.li::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;background:linear-gradient(90deg,#647fd0,#6fcfd8)}
+/* a picture lying on a picture */
+.stk{position:relative;width:min(100%,var(--W))}
+.stk>*{position:absolute;left:var(--l);top:var(--t);width:var(--w)}
+.stk img{width:100%!important}
+/* a ring with links round it */
+.whl{width:min(100%,var(--W))}
+.whl .rg img{display:block}
+.whl .btn{min-height:0;padding:5px;border-radius:4px;background:none;color:#0b2d4e;font-size:15px;line-height:1.2}
+.whl a.btn:hover{background:none;text-decoration:underline}
+.whl .t{font-size:13.5px;line-height:1.3}
+@media(min-width:1000px){
+.whl{position:relative}
+.whl>*{position:absolute;left:var(--l);top:var(--t);width:var(--w)}
+.whl .lab{height:var(--h);display:flex;align-items:center;justify-content:center;text-align:center}
+.whl .rg img{width:100%!important}
+.whl .mid .t [style*='font-size:16px']{font-size:13px!important}
+.dot{height:var(--h);border-radius:50%;background:#111}
+}
+@media(max-width:999px){
+.whl{aspect-ratio:auto!important;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.whl .dot{display:none}
+.whl .rg{flex:0 0 100%}.whl .rg img{width:150px!important;margin:auto}
+.whl .lab{display:flex}
+.whl .btn{min-height:44px;padding:8px 14px;border:1px solid #9db0c2;border-radius:22px}
+.whl .mid{flex:0 0 100%;text-align:center}
+.whl .mid .t{font-size:15.5px}
+}
+@media(min-width:1241px) and (max-width:1420px){.name{font-size:6vw;padding-left:120px}}
+@media(max-width:760px){
+.page section .in{padding:26px 16px;gap:18px;grid-template-columns:none}
+.gal{gap:14px}
+.gal figure{flex:0 1 calc(50% - 7px)}
+.gal.big figure{flex:1 1 100%;max-width:420px}
+.hxs{gap:4px}.hx{width:112px;height:112px;font-size:11.5px}.hx span{max-width:94px}
+}
+.page .emb.full img{max-width:none}
